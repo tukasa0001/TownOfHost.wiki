@@ -3,7 +3,12 @@
 
 しかし、以下の制限が発生することにご注意ください。
 - ホストが途中抜けをするなどの要因でホストが変更された場合、追加役職に関する処理が正常に動作しません。
-- 特殊役職を使用した場合、その特殊役職の設定を書き換える。(例 : 通気口のクールダウンをなくすなど)
+
 なお、ホスト以外のプレイヤーがこのModを導入した状態でプレイすると、以下のような変更が行われます。
 - 特殊役職独自の開始画面の表示
+- 設定項目の追加
 - その他
+
+# Disclaimer
+
+_This mod is not affiliated with Among Us or Innersloth LLC, and the content contained therein is not endorsed or otherwise sponsored by Innersloth LLC. Portions of the materials contained herein are property of Innersloth LLC. © Innersloth LLC._
