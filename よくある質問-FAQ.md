@@ -81,7 +81,7 @@ This mod is being created in accordance with the [AMONG US MOD POLICY](https://w
 
 ## I've found a bug, how do I report it?
 <!-- 詳しいバグ報告方法のページを作ってリンクする -->
-Please [join out discord](https://discord.gg/Et9RbMs6Y6) and create a bug report ticket.
+Please [join our discord](https://discord.gg/Et9RbMs6Y6) and create a bug report ticket.
 <!--
 その際に以下の情報を含めてください。
 
