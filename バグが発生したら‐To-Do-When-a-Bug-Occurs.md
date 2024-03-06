@@ -17,10 +17,9 @@
       - `LCtrl`+`F1`を押す
       - ゲーム内チャットに`/dump`と送信する
       - 歯車マークの設定内「TOHの設定」から「ログを出力」をクリックする
-    - AmongUsを終了してしまった場合，AmongUsを**絶対に起動せず**，TOHがインストールされているAmongUsフォルダの`BepInEx`フォルダ内にある`LogOutput`からはじまる名前のファイルをどこかにコピーしておいてください  
+    - AmongUsを終了してしまった場合，AmongUsを**絶対に起動せず**，`Win`+`R`を押すと現れる下の画像のような画面に`%TOWN_OF_HOST_DIR_ROOT%/BepInEx`と入力してOKを押し，開かれたフォルダにある`LogOutput`からはじまる名前のログファイルをどこかにコピーしておいてください  
+      ![image](https://github.com/tukasa0001/TownOfHost/assets/86903430/eef0365d-ed07-4788-99d1-6f50466d518d)  
       **<u>AmongUsを起動するとログファイルが消失してしまい，復元できません．ログファイルの保全を行うまでAmongUsを起動しないでください！</u>**
-    <!-- AmongUsを終了してしまった場合，AmongUsを**絶対に起動せず**，`Win`+`R`を押すと現れる下の画像のような画面に`%TOWN_OF_HOST_DIR_ROOT%/BepInEx`と入力してOKを押し，開かれたフォルダにある`LogOutput`からはじまる名前のログファイルをどこかにコピーしておいてください  
-      ![image](https://github.com/tukasa0001/TownOfHost/assets/86903430/eef0365d-ed07-4788-99d1-6f50466d518d)-->
 1.  Discordの **#ticket** チャンネルからバグ報告チケットを作成する
 1.  作成したチケットに以下の情報を送信する
     - ログファイル
@@ -56,10 +55,9 @@ Please create a bug ticket following these steps.
       - `LCtrl`+`F1`
       - Send `/dump` to in-game chat
       - In the gear mark options menu, click on "TOH Options" and then "Output Log".
-    - If you have quit AmongUs, **NEVER start AmongUs**, and keep somewhere else the file named starting with `LogOutput` in the `BepInEx` folder of the AmongUs folder where TOH is installed.  
+    - If you have quit AmongUs, **NEVER start AmongUs**, press `Win`+`R`, enter `%TOWN_OF_HOST_DIR_ROOT%/BepInEx`, hit OK, and keep somewhere else the file named starting with `LogOutput`.  
+      ![image](https://github.com/tukasa0001/TownOfHost/assets/86903430/eef0365d-ed07-4788-99d1-6f50466d518d)  
       **<u>If you start AmongUs, the log will be LOST permanently and canNOT be restored. Do NOT start AmongUs until you are sure that your log file has been kept safe!</u>**
-    <!-- If you have quit AmongUs, **NEVER start AmongUs**, press `Win`+`R`, enter `%TOWN_OF_HOST_DIR_ROOT%/BepInEx`, hit OK, and keep somewhere else the file named starting with `LogOutput`. 
-      ![image](https://github.com/tukasa0001/TownOfHost/assets/86903430/eef0365d-ed07-4788-99d1-6f50466d518d)-->
 1.  Create a bug ticket from the Discord **#ticket** channel.
 1.  Send the following informations in your ticket:
     - log file(s)
